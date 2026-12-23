@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "appName": "Templizoo",
+  "minAndroidAppVersionCode": 1,
+  "updatedAt": "2026-12-23T11:34:34.083Z",
+  "assetBaseUrl": "",
+  "privacyPolicyUrl": "https://templizoo.app/privacy",
+  "termsUrl": "https://templizoo.app/terms",
+  "totalTemplates": 12,
+  "pages": [
+    "page_1.json"
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "All",
+      "subtitle": "Curated classic collection"
+    },
+    {
+      "id": "seamless",
+      "name": "Seamless",
+      "subtitle": "Swipe-through panoramas"
+    },
+    {
+      "id": "magazine",
+      "name": "Editorial",
+      "subtitle": "Timeless magazine spreads"
+    },
+    {
+      "id": "film",
+      "name": "Film 35mm",
+      "subtitle": "Analog strips & contact sheets"
+    },
+    {
+      "id": "instant",
+      "name": "Instant Print",
+      "subtitle": "Classic bordered snapshots"
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "subtitle": "Quiet galleries & negative space"
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "subtitle": "Deckled notes & archival tape"
+    },
+    {
+      "id": "dump",
+      "name": "Photo Dump",
+      "subtitle": "Multi-photo storytelling grids"
+    },
+    {
+      "id": "moodboard",
+      "name": "Mood Board",
+      "subtitle": "Curated textures & color studies"
+    },
+    {
+      "id": "story",
+      "name": "Story 9:16",
+      "subtitle": "Vertical journal covers"
+    }
+  ],
+  "fonts": [
+    {
+      "id": "serif",
+      "name": "Editorial Serif",
+      "sample": "Atelier",
+      "category": "Display",
+      "license": "OFL / System"
+    },
+    {
+      "id": "serif_italic",
+      "name": "Classic Italic",
+      "sample": "Autumn",
+      "category": "Editorial",
+      "license": "OFL / System"
+    },
+    {
+      "id": "sans",
+      "name": "Atelier Sans",
+      "sample": "MINIMAL",
+      "category": "Body",
+      "license": "OFL / System"
+    },
+    {
+      "id": "sans_bold",
+      "name": "Grotesque Bold",
+      "sample": "ISSUE 04",
+      "category": "Headline",
+      "license": "OFL / System"
+    },
+    {
+      "id": "mono",
+      "name": "Archive Mono",
+      "sample": "24A · 1998",
+      "category": "Stamp",
+      "license": "OFL / System"
+    },
+    {
+      "id": "condensed",
+      "name": "Gallery Narrow",
+      "sample": "LOOKBOOK",
+      "category": "Poster",
+      "license": "OFL / System"
+    },
+    {
+      "id": "script",
+      "name": "Signature Note",
+      "sample": "Memoirs",
+      "category": "Accent",
+      "license": "OFL / System"
+    }
+  ],
+  "policy": {
+    "requiresAccount": false,
+    "collectsPersonalData": false,
+    "usesPhotoPickerOnly": true,
+    "originalAssetsOnly": true
+  }
+}
